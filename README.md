@@ -8,7 +8,7 @@
 
 ---
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C9D1D9&width=520&height=35&lines=Learning.+Building.+Improving.;Exploring+Software+Development+%26+Data;Turning+ideas+into+code." alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=C9D1D9&width=520&height=35&lines=Learning.+Building.+Improving.;Exploring+Software+Development+%26+Data;Turning+ideas+into+code." alt="Typing SVG">
 </p>
 ---
 
