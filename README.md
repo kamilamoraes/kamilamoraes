@@ -1,4 +1,4 @@
-<img width="1152" height="648" alt="Plano de Fundo para Vídeo Cor e Estilo Gradiente Rosa Rosa-claro (16)" src="https://github.com/user-attachments/assets/33c85e98-f3ae-4cf6-b52c-e2d437f23c1e" />
+<img width="1152" height="648" alt="Plano de Fundo para Vídeo Cor e Estilo Gradiente Rosa Rosa-claro (20)" src="https://github.com/user-attachments/assets/87f63463-9a37-4029-9ad4-d00ae96ea692" />
 
 # Hi, I'm Kamila! 😊
 
