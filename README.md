@@ -1,3 +1,5 @@
+<img width="1152" height="648" alt="Plano de Fundo para Vídeo Cor e Estilo Gradiente Rosa Rosa-claro (11)" src="https://github.com/user-attachments/assets/e36d89e8-fc92-4bf3-8138-61efa3af4619" />
+
 # Hi, I'm Kamila! 😊
 
 🎓 Software Engineering Student
